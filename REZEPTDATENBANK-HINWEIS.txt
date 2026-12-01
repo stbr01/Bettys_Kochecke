@@ -1,5 +1,1 @@
-HISTORISCHER HINWEIS (frühere Version 6, 21. November 2026)
-
-Die damalige Version umfasste 34 individuell ausgearbeitete Rezepte und verwies auf bewertete Inspirationsrezepte. Die vereinfachten Fassungen waren nicht probegekocht.
-
-AKTUELLER STAND: Siehe README.md und TESTBERICHT.md für Version 1.0.1 mit 228 Rezepten und 183 Zutaten. Frühere Zahlen und Qualitätsaussagen sind nicht auf den aktuellen Gesamtbestand übertragbar.
+AKTUELLER STAND (1.0.6): 227 Rezepte, 209 Zutaten. Maßgeblich sind die Dateien unter data/ und README.md.

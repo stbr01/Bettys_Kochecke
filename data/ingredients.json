@@ -913,5 +913,135 @@
     "id": "apfelmus",
     "name": "Apfelmus",
     "category": "Vorrat & Saucen"
+  },
+  {
+    "id": "apfel",
+    "name": "Apfel",
+    "category": "Obst & Nüsse"
+  },
+  {
+    "id": "apfelsaft",
+    "name": "Apfelsaft",
+    "category": "Vorrat & Saucen"
+  },
+  {
+    "id": "backpulver",
+    "name": "Backpulver",
+    "category": "Vorrat & Saucen"
+  },
+  {
+    "id": "blaetterteig",
+    "name": "Blätterteig",
+    "category": "Beilagen & Getreide"
+  },
+  {
+    "id": "burrito_gewuerz",
+    "name": "Burrito-Gewürzmischung",
+    "category": "Gewürze & Kräuter"
+  },
+  {
+    "id": "cannelloni",
+    "name": "Cannelloni",
+    "category": "Beilagen & Getreide"
+  },
+  {
+    "id": "cashewkerne",
+    "name": "Cashewkerne",
+    "category": "Obst & Nüsse"
+  },
+  {
+    "id": "cheddar",
+    "name": "Cheddar",
+    "category": "Milchprodukte & Eier"
+  },
+  {
+    "id": "fleckerl",
+    "name": "Fleckerl",
+    "category": "Beilagen & Getreide"
+  },
+  {
+    "id": "knoblauchpulver",
+    "name": "Knoblauchpulver",
+    "category": "Gewürze & Kräuter"
+  },
+  {
+    "id": "kritharaki",
+    "name": "Kritharaki (Reisnudeln)",
+    "category": "Beilagen & Getreide"
+  },
+  {
+    "id": "majoran",
+    "name": "Majoran",
+    "category": "Gewürze & Kräuter"
+  },
+  {
+    "id": "rotkraut",
+    "name": "Rotkraut",
+    "category": "Gemüse & Salat"
+  },
+  {
+    "id": "salat",
+    "name": "Salatblätter",
+    "category": "Gemüse & Salat"
+  },
+  {
+    "id": "schmelzkaese",
+    "name": "Schmelzkäse",
+    "category": "Milchprodukte & Eier"
+  },
+  {
+    "id": "strudelteig",
+    "name": "Strudelteig",
+    "category": "Beilagen & Getreide"
+  },
+  {
+    "id": "tortillas",
+    "name": "Weizentortillas",
+    "category": "Beilagen & Getreide"
+  },
+  {
+    "id": "brezen",
+    "name": "Laugenbrezen",
+    "category": "Beilagen & Getreide"
+  },
+  {
+    "id": "weisswurst",
+    "name": "Weißwürste",
+    "category": "Fleisch & Wurst"
+  },
+  {
+    "id": "rinderfaschiertes",
+    "name": "Rinderfaschiertes",
+    "category": "Fleisch & Wurst"
+  },
+  {
+    "id": "suesse_senf",
+    "name": "Süßer Senf",
+    "category": "Vorrat & Saucen"
+  },
+  {
+    "id": "kirschen",
+    "name": "Kirschen",
+    "category": "Obst & Nüsse"
+  },
+  {
+    "id": "pistazien",
+    "name": "Pistazien",
+    "category": "Obst & Nüsse"
+  },
+  {
+    "id": "burger_buns",
+    "name": "Burgerbrötchen",
+    "category": "Beilagen & Getreide"
+  },
+  {
+    "id": "leberkaese",
+    "name": "Leberkäse",
+    "category": "Fleisch & Wurst"
+  },
+  {
+    "id": "roesti",
+    "name": "Kroketten (fertig)",
+    "category": "Beilagen & Getreide"
   }
 ]

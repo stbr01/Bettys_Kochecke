@@ -1,17 +1,17 @@
-# Bettys Kochecke – Version 1.0.3
+# Bettys Kochecke – Version 1.0.6
 
 Persönlicher Rezeptgenerator mit Zutaten-Auswahl, Zufallsrezepten, Rezeptlinks und wiederverwendbaren Zutatenlisten-QR-Codes. Bereitstellung als statische Webseite, z. B. über Cloudflare Pages.
 
 ## Aktueller Stand
 
-- **228 Rezepte**, darunter die gemeinsam ausgearbeiteten Familienrezepte `betty001` bis `betty037`.
-- **183 Zutaten** in den neun von der Anwendung unterstützten Kategorien.
+- **227 Rezepte**, darunter die gemeinsam ausgearbeiteten Familienrezepte `betty001` bis `betty109`.
+- **209 Zutaten** in den neun von der Anwendung unterstützten Kategorien.
 - Die Anzeige der Rezeptanzahl wird beim Laden automatisch aus `data/recipes.json` berechnet.
 - **Sauerrahm** hat die interne Zutaten-ID `schmand`, damit vorhandene Rezepte weiter funktionieren.
 - Vier zuvor entfernte Internet-Rezepte (`q008`, `q017`, `q030`, `q067`) bleiben ausgeschlossen.
 - Das doppelt vorhandene Carbonara-Rezept `v9_001` wurde entfernt. Die persönlich ausgearbeitete Fassung `betty003` bleibt enthalten.
 - Vier Zutatenkategorien (`wurst`, `kalbfleisch`, `kuemmel`, `knoedelbrot`) wurden an die sichtbaren Kategorien angepasst.
-- Die Webseite zeigt unten **Version 1.0.3** und die dynamische Rezeptanzahl.
+- Die Webseite zeigt unten **Version 1.0.6** und die dynamische Rezeptanzahl.
 
 ## Deployment
 
@@ -34,3 +34,26 @@ Lokale Zutaten-Auswahlen werden im Browser gespeichert. Salz, Pfeffer und Öl ge
 ## Datenhinweis
 
 Rezepte sind redaktionelle Alltagsfassungen und nicht durchgängig probegekocht. Externe Quellen oder Bewertungen gelten gegebenenfalls für die verlinkten Inspirationsrezepte, nicht für die eigene Fassung.
+
+## Neue Familienrezepte (v1.0.4)
+
+46 neue Rezepte (`betty038` bis `betty083`) sind ergänzt. Die Rezepte wurden aus der gemeinsamen Einzelbesprechung übernommen; bereits vorhandene Gerichte wurden nicht dupliziert. Das bestehende Rezept `betty035` (Frittatenrollen) wurde mit 500 g Faschiertem und den zuletzt vereinbarten Gewürzen aktualisiert. Der Zutatenbestand wurde nur um tatsächlich benötigte Einträge erweitert.
+
+Hinweis: Wegen der längeren Zutatenliste sind vorher erzeugte QR-Links möglicherweise nicht mehr kompatibel; eine Rückwärtskompatibilität war nicht gewünscht. Neue QR-Codes immer mit Version 1.0.4 erstellen.
+
+
+## Änderung Version 1.0.6 (Zutatenvereinfachung)
+
+- Weiterhin **227 Rezepte**, nun **209 Zutaten**.
+- Entenkeulen mit Rotkraut werden statt Erdäpfelknödeln mit selbst gemachtem Erdäpfelpüree serviert.
+- Pizza Bianca erhält einen selbst gemachten Pizzateig aus Mehl, Germ, Wasser, Öl und Salz (inklusive Gehzeit).
+- Im Lachs-Blätterteig-Rezept wird allgemeines Pesto statt Pesto Rosso verwendet.
+- In beiden Süß-Sauer-Rezepten ersetzt Essig den Reisessig.
+- Die vier nicht mehr verwendeten Zutaten (Erdäpfelknödel, Pizzateig, Pesto Rosso, Reisessig) wurden entfernt.
+- Durch die veränderte Zutatenliste müssen bisherige Zutatenlisten-QR-Codes ggf. neu erstellt werden.
+
+## Version 1.0.6 – handschriftliche Familienliste
+
+- Nach Abgleich der drei Fotos 26 bislang fehlende Gerichte ergänzt.
+- Stand: 227 Rezepte, 209 Zutaten. Die bereits vorhandenen Rezepte bleiben unverändert.
+- Unklare Stichworte wie „Lachs-Fix“, „Grillen“ und „Gebackenes Rindfleisch + …“ wurden nicht als eigene Rezepte interpretiert.

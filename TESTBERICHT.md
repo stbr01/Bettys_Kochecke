@@ -26,3 +26,12 @@ Die Datenprüfung und JavaScript-Syntaxprüfung sind automatisiert. Sie ersetzen
 - Direkte Rezeptlinks und QR-Zutatenlisten-Links enthalten optional `m=1` oder `m=2`; ohne Parameter gilt 0.
 - Lokale Auswahl der Toleranz wird gespeichert.
 - Geprüft: JavaScript-Syntax (Node.js), JSON-Validität (228/183), Filter für 0/1/2 fehlende Zutaten mit Beispielrezept und QR-Kodierung. Kein vollständiger Browser-Test.
+
+
+## Prüfung Version 1.0.6
+
+- 227 Rezepte, 209 Zutaten, keine doppelten Zutaten- oder Rezept-IDs.
+- Alle Zutatenreferenzen in `ingredientIds` und `ingredients` stimmen überein und referenzieren gültige Zutaten.
+- Die vier entfernten Zutaten werden von keinem Rezept mehr referenziert.
+- HTML-Cacheparameter auf `v=16` erhöht; angezeigte Version 1.0.6.
+- Prüfung statisch; interaktive Browser-/Cloudflare-Tests noch offen.
